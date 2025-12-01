@@ -1,0 +1,49 @@
+.header {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 0.5px solid gray;
+}
+
+.brand img {
+    max-width: 300px;
+    height: 64px;
+}
+
+.nav-link {
+    color: #fff;
+    padding: 5px 12px;
+    margin: 0;
+    border-radius: 3px;
+    line-height: 24px;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.5s ease;
+}
+
+.active {
+    background-color: #c52d2f;
+}
+
+.nav-link:hover {
+    background-color: #c52d2f;
+}
+
+.header-nav {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.header-nav input {
+    background-color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    color: gray;
+    width: 120px;
+    border-radius: 4px;
+    padding: 0 5px;
+    height: 32px;
+}

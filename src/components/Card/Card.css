@@ -1,0 +1,20 @@
+.card {
+    max-width: 330px;
+    max-height: 335px;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+}
+
+.card h4 {
+        color: #F4722B;
+        font-size: 16px;
+}
+
+.card:hover h4 {
+    color: #ffcb69;
+}
