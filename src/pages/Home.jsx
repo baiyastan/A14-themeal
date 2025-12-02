@@ -2,6 +2,7 @@ import React, {useState, useEffect} from 'react'
 import Banner from '../components/Banner/Banner'
 import Card from '../components/Card/Card'
 import axios from "axios"
+import Flag from '../components/Flag/Flag'
 
 const API = "https://www.themealdb.com/api/json/v1/1/search.php?s=a"
 
@@ -31,6 +32,7 @@ function Home() {
           ))
         }
       </div>
+      <Flag />
     </div>
   )
 }

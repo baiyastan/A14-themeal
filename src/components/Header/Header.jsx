@@ -9,6 +9,7 @@ function Header() {
   function goToSearch(e) {
     if(e.keyCode === 13) {
       navigate(`/search/${text}`)
+      setText("")
     }
   }
 
